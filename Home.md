@@ -4,4 +4,4 @@ This application has been developed to handle a continuous act numbering across 
 
 Dependencies : jQuery v3.2.1
 
-Demo : [https://archeographe.net/numeroActe/](https://archeographe.net/numeroActe/)
+Demo : [https://archeographe.net/numeroActe/](https://archeographe.net/numeroActe/index.php)
